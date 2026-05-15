@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="topo1">
+            <h3>Lunary</h3>
+            <a href="index.html">Início</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="conteudo">
+            <h1 class="titulo">Cadastre aqui seus produtos:</h1>
+
+            <div class="formulario">
+                <label for="nome">Nome de seu produto</label>
+                <input type="text" id="nome" placeholder="Ex: pó compacto">
+
+                <label for="preco">Preço de seu produto</label>
+                <input type="number" id="preco" placeholder="Ex: R$ 29,99 un">
+                <button onclick="cadastrarProduto()">Cadastrar</button>
+                <p id="mensagem"></p>
+
+                <h2>Produtos cadastrados:</h2>
+                <ul id="listaProdutos"></ul>
+
+                <p id="quantidade"></p>
+            </div>
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

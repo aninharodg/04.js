@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(151, 68, 68, 0.5), rgba(165, 125, 125, 0.5)),
+    url("imagem/make.avif");
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+header {
+    text-align: center;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+
+.topo1 a {
+    color: #ff65a8;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+.topo1 {
+   background-image: linear-gradient(#ffb4d5,#fdde5f );
+}
+
+.conteudo {
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap:2px;
+    width: 30%;
+    justify-self: center;
+}
+
+button {
+    background-color: #ff85ba;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
